@@ -22,8 +22,10 @@ The downloads currently are on the V-USB wiki page, [here](http://vusb.wikidot.c
 ## Various Notes
 
 This project includes firmware design for these relay boards:
-[https://github.com/artekw/usbRelay](github.com/artekw/usbRelay)
+[github.com/artekw/usbRelay](https://github.com/artekw/usbRelay)
 
 ## Similar projects:
 
 "USB Relay driver for linux" [github.com/darrylb123/usbrelay](https://github.com/darrylb123/usbrelay)
+
+"Simple Python Module for controlling usb relays", python-simple-usbarray [github.com/patrickjahns/simpleusbrelay](https://github.com/patrickjahns/simpleusbrelay)
