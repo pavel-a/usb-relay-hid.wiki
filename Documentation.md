@@ -1,0 +1,23 @@
+## Simple command-line utility
+
+See the readme file in the "commandline" project [link](https://github.com/pavel-a/usb-relay-hid/blob/master/commandline/README-hidusb-relay-cmd.txt).
+
+The utility supports multiple 1-, 2- or 4-relays USB boards. The boards are identified by their "unique serial" string.
+
+For more robustness, the utility will read back the relay state after on/off command; the exit code is success (0) only if the read-back status is correct.
+
+## C/C++ Library
+
+Not ready yet. The API will be based on the Windows DLL provided by the manufacturer(s).
+
+
+## Dependencies and license
+
+The only dependency is libusb (currently v0.1, later maybe v. 1.x) on Linux or other platforms that have libusb. We do not want to use any HID libraries because they are more complicated and not always available.
+Tweaking of device detection (ex. udev scripts on Linux) may be needed to properly configure the devices.
+
+On Windows: using the built-in HID support, no extra dependencies at all.
+
+## Usage (hardware, electrical design)
+
+The E-bay sellers provide the scheme and details on the electric connection.
