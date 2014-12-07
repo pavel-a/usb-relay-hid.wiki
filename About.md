@@ -10,7 +10,6 @@ The big advantage of HID-based interface is that no kernel drivers and no simula
 
 The vendors currently offer only API library for Windows, and only in binary form.
 We are not associated with the manufacturer(s) of these devices or author(s) of the original software offered by eBay sellers.
-Our intent is to make this device usable on Linux (and any other OS that supports libusb) as well as on 64-bit Windows.
 
 The main project web page is on the [V-USB wiki](http://vusb.wikidot.com/project:driver-less-usb-relays-hid-interface "driver-less-usb-relays-hid-interface"). This is because the firmware of the device is based on [V-USB](http://www.obdev.at/products/vusb/index.html). V-USB enables amazingly simple and low-cost USB hardware solutions. This repository, however,  contains only the host side software.
 
@@ -21,11 +20,15 @@ The downloads currently are on the V-USB wiki page, [here](http://vusb.wikidot.c
 
 ## Various Notes
 
-This project includes firmware design for these relay boards:
-[github.com/artekw/usbRelay](https://github.com/artekw/usbRelay)
+These projects includes firmware design for these relay boards:  
+[github.com/artekw/usbRelay](https://github.com/artekw/usbRelay)  
+[github.com/johannesk/usb-relay](https://github.com/johannesk/usb-relay)  by Johannes Krude
 
 ## Similar projects:
 
 "USB Relay driver for linux" [github.com/darrylb123/usbrelay](https://github.com/darrylb123/usbrelay)
 
 "Simple Python Module for controlling usb relays", python-simple-usbarray [github.com/patrickjahns/simpleusbrelay](https://github.com/patrickjahns/simpleusbrelay)
+
+
+USB Relay [github.com/johannesk/usb-relay](https://github.com/johannesk/usb-relay)  by Johannes Krude - complete with hardware and firmware, based on V-USB, but not HID - so requires a driver.
