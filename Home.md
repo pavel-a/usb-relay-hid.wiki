@@ -3,7 +3,7 @@
 ![](http://vusb.wdfiles.com/local--files/project:driver-less-usb-relays-hid-interface/relay1.jpg)
 ![](http://vusb.wdfiles.com/local--files/project:driver-less-usb-relays-hid-interface/relay2.jpg)
 
-The goal of this little project is to provide open-source API for low-cost USB HID relays 
+The goal of this little project is to provide open source API for low-cost USB HID relays 
 (search on eBay for "5V USB Relay Programmable Computer Control For Smart Home").
 
 The big advantage of HID-based interface is that no kernel drivers and no simulated COM-ports are needed. It is easy to detect and address the connected devices.
