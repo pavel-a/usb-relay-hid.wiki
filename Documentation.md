@@ -13,10 +13,10 @@ Not ready yet. The API will be based on the Windows DLL provided by the manufact
 
 ## Dependencies and license
 
-The only dependency is libusb (currently v0.1, later maybe v. 1.x) on Linux or other platforms that have libusb. We do not want to use any HID libraries because they are more complicated and not always available.
+The only runtime dependency is libusb (currently v0.1, later maybe v. 1.x) on Linux or other platforms that have libusb. We do not want to use any HID libraries because they are more complicated and not always available.
 Tweaking of device detection (ex. udev scripts on Linux) may be needed to properly configure the devices.
 
-On Windows: using the built-in HID support, no extra dependencies at all.
+On Windows: using the built-in HID support, no extra run time dependencies at all.
 
 ## Usage (hardware, electrical design)
 
