@@ -27,7 +27,7 @@ These projects includes firmware design for these relay boards:
 
 ## Similar projects:
 
-"USB Relay driver for linux" [github.com/darrylb123/usbrelay](https://github.com/darrylb123/usbrelay)
+"Control usb relay - based on hidapi" [github.com/darrylb123/usbrelay](https://github.com/darrylb123/usbrelay)
 
 "Simple Python Module for controlling usb relays", python-simple-usbarray [github.com/patrickjahns/simpleusbrelay](https://github.com/patrickjahns/simpleusbrelay)
 
