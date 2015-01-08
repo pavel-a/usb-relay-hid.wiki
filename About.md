@@ -2,6 +2,7 @@
 
 ![](http://vusb.wdfiles.com/local--files/project:driver-less-usb-relays-hid-interface/relay1.jpg)
 ![](http://vusb.wdfiles.com/local--files/project:driver-less-usb-relays-hid-interface/relay2.jpg)
+![](http://vusb.wdfiles.com/local--files/project:driver-less-usb-relays-hid-interface/relay8.jpg)
 
 The goal of this little project is to provide open source API for low-cost USB HID relays 
 (search on eBay for "5V USB Relay Programmable Computer Control For Smart Home").
@@ -29,6 +30,8 @@ These projects includes firmware design for these relay boards:
 "USB Relay driver for linux" [github.com/darrylb123/usbrelay](https://github.com/darrylb123/usbrelay)
 
 "Simple Python Module for controlling usb relays", python-simple-usbarray [github.com/patrickjahns/simpleusbrelay](https://github.com/patrickjahns/simpleusbrelay)
+
+"A tool to control a USBRelay2 board" [github.com/davidbuechi/UsbRelay](https://github.com/davidbuechi/UsbRelay)
 
 
 USB Relay [github.com/johannesk/usb-relay](https://github.com/johannesk/usb-relay)  by Johannes Krude - complete with hardware and firmware, based on V-USB, but not HID - so requires a driver.
