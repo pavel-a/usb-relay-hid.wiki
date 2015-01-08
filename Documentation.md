@@ -1,6 +1,6 @@
 ## Simple command-line utility
 
-The utility supports multiple 1-, 2- or 4-relays USB boards. The boards are identified by their "unique serial" string.
+The utility supports multiple 1-, 2- or 4-relays USB boards. The boards are identified by their "unique serial" string. 4 and 8-relays boards not tested yet.
 
 **Usage and examples**: see the [readme file in the "commandline" project](https://github.com/pavel-a/usb-relay-hid/blob/master/commandline/README-hidusb-relay-cmd.txt).
 
@@ -16,7 +16,7 @@ Not ready yet. The API will be based on the Windows DLL provided by the manufact
 ## Dependencies and license
 
 The only runtime dependency is libusb (currently v0.1, later maybe v. 1.x) on Linux or other platforms that have libusb.  
-We do not want to use any HID libraries because they are more complicated, not always available, and we'd rather avoid touching non-USB devices (BT, I2C or whatever).    
+We do not want to use any 3rd party HID libraries because they are more complicated, not always available, and we'd rather avoid touching non-USB devices (BT, I2C or whatever).    
 Tweaking of device detection (ex. udev scripts on Linux) may be needed to properly configure the devices.
 
 On Windows: using the built-in HID support, no extra run time dependencies at all.
