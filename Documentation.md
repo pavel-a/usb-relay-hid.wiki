@@ -1,14 +1,17 @@
 ## Simple command-line utility
 
-The utility supports multiple 1-, 2- 4- or 8-relays USB boards. The boards are identified by their "unique serial" string. 
+The utility supports multiple 1-, 2- 4- or 8-relays USB boards. 
+
+It works on Windows (any version, 32 and 64-bit), Linux (any version on LE arch, via libusb 0.1), Apple OS X 10.9+.
 
 Note: I do not have 4 and 8-relays devices, so these not tested yet.
 
 **Usage and examples**: see the [readme file in the "commandline" project](https://github.com/pavel-a/usb-relay-hid/blob/master/commandline/README-hidusb-relay-cmd.txt).
 
+The boards are identified by their "unique serial" string.
+ 
 For more robustness, the utility will read back the relay state after on/off command; the exit code is success (0) only if the read-back status is correct.
 
-Supported platforms: Windows (any version, 32 and 64-bit), Linux (any version on LE arch, via libusb 0.1), Apple OS X 10.9+.
 
 ## C/C++ Library
 
