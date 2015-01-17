@@ -1,4 +1,4 @@
-## Simple command-line utility
+## Command-line utility
 
 The utility supports multiple 1-, 2- 4- or 8-relays USB boards. 
 
