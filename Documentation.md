@@ -8,13 +8,11 @@ It works on Windows (any version, 32 and 64-bit), Linux (any version, via libusb
 
 Note: I do not have 4 and 8-relays devices, so these not tested yet.
 
-For more robustness, the utility will read back the relay state after on/off command; the exit code is success (0) only if the read-back status is correct.
+On Windows and OS X it runs using the built-in HID support, no extra run time dependencies at all, and no admin rights needed.
 
-On Windows and OS X it runs using the built-in HID support, no extra run time dependencies at all, and no admin rights.
+On Linux, tweaking of device detection (ex. udev scripts) may be needed to allow non-root users access the devices.
 
-On Linux, tweaking of device detection (ex. udev scripts) may be needed to properly configure the devices.
-
-On Linux or other platforms that use libusb, libusb library must be installed (currently v0.1, later maybe v. 1.x).  
+On Linux or other platforms that use libusb, the libusb library must be installed (currently v0.1, later maybe v. 1.x).  
 Unless the software is built statically, the C runtime libraries (libc or Visual C++ runtme) must be installed.
 
 ## C/C++ Library
@@ -27,19 +25,24 @@ Documentation: [doc/Readme_USB-Relay-DLL.md](https://github.com/pavel-a/usb-rela
 
 Source tree:
 
- * commandline - the command line utility 
- * lib - the library
- * doc - documentation (see also docum files in other dirs)
- * windows-vs - Stuff specific for building on Windows, using VS 2013 or 2008:  
+ * `commandline` - the command line utility 
+ * `lib` - the library
+ * `doc` - documentation (see also docum files in other dirs)
+ * `windows-vs` - Stuff specific for building on Windows, using VS 2013 or 2008:  
    The VS solution files and VS projects specific to Windows.
 
+## How to build
+
+ * **Linux**: `cd commandline && make`
+ * **OS X**:  `cd commandline && xcodebuild`
+ * **Windows**: Run Visual Studio; open the solution in windows-vc dir. Select configuration and build.
 
 Required to build:
  * Windows, VS 2013 Communtity edition: just this, and its matching SDK.
  * Windows, VC++ 2008, 2010: Windows Driver Kit (WDK) 7.1 or newer.
  * Windows with GCC/Mingw: not yet.
  * OS X: Xcode 6 and IOKit framework
- * Linux: libusb-devel, a standard C compiler & make package.
+ * Linux: libusb-devel + standard C compiler & make package.
 
 We do not want to use 3rd party HID libraries instead of libusb, because they tend to be more more complicated than libusb, and not always available.
 
