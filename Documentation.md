@@ -33,7 +33,7 @@ Source tree:
 
 ## How to build
 
- * **Linux**: `cd commandline && make`
+ * **Linux**: `cd commandline/makemake && make`
  * **OS X**:  `cd commandline && xcodebuild`
  * **Windows**: Run Visual Studio; open the solution in windows-vc dir. Select configuration and build.
 
@@ -42,13 +42,13 @@ Required to build:
  * Windows, VC++ 2008, 2010: Windows Driver Kit (WDK) 7.1 or newer.
  * Windows with GCC/Mingw: not yet.
  * OS X: Xcode 6 and IOKit framework
- * Linux: libusb-devel + standard C compiler & make package.
+ * Linux: libusb-devel + standard C toolkit package.
 
-We do not want to use 3rd party HID libraries instead of libusb, because they tend to be more more complicated than libusb, and not always available.
+We do not want to use 3rd party HID libraries instead of libusb, because they tend to be more complicated than libusb, and not always available.
 
 ## Hardware, electrical design
 
-The E-bay sellers provide the scheme and details on the electric connection.
+The E-bay merchants provide the scheme and details on the electric connection.
 There are various models: for 250V AC, 12 or 5V DC, and others.
 
 **WE DO NOT TAKE RESPONSIBILITY FOR ANY DAMAGE**. Use the software on your own risk.
