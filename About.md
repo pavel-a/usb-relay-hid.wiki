@@ -4,7 +4,7 @@
 ![](http://vusb.wdfiles.com/local--files/project:driver-less-usb-relays-hid-interface/relay2.jpg)
 ![](http://vusb.wdfiles.com/local--files/project:driver-less-usb-relays-hid-interface/relay8.jpg)
 
-The goal of this little project is to provide open source API for low-cost USB HID relays 
+The goal of this small project is to provide open source API for low-cost USB HID relays 
 (search on eBay for "5V USB Relay Programmable Computer Control For Smart Home").
 
 The big advantage of HID-based interface is that no kernel drivers and no simulated COM-ports are needed. It is easy to detect and address the connected devices.
@@ -17,15 +17,14 @@ The project home page is on the [V-USB wiki](http://vusb.wikidot.com/project:dri
 
 ## Binary downloads
 
-The downloads currently are on the V-USB wiki page, [here](http://vusb.wikidot.com/project:driver-less-usb-relays-hid-interface).
+The downloads are on the Releases page.
 
-## Various Notes
+## Similar and related projects:
 
 These projects includes firmware design for these relay boards:  
 [github.com/artekw/usbRelay](https://github.com/artekw/usbRelay)  
 [github.com/johannesk/usb-relay](https://github.com/johannesk/usb-relay)  by Johannes Krude
 
-## Similar projects:
 
 "Control usb relay - based on hidapi" [github.com/darrylb123/usbrelay](https://github.com/darrylb123/usbrelay)
 
