@@ -15,9 +15,9 @@ We are not associated with the manufacturer(s) of these devices or author(s) of 
 The project home page is on the [V-USB wiki](http://vusb.wikidot.com/project:driver-less-usb-relays-hid-interface "driver-less-usb-relays-hid-interface"). This is because the firmware of the device is based on [V-USB](http://www.obdev.at/products/vusb/index.html). V-USB enables amazingly simple and low-cost USB hardware solutions. This repository, however,  contains only the host side software.
 
 
-## Binary downloads
+## Downloads
 
-The downloads are on the Releases page.
+Binary and source downloads are on the Releases page.
 
 ## Similar and related projects:
 
