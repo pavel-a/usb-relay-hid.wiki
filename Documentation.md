@@ -17,8 +17,11 @@ Unless the software is built statically, the C runtime libraries (libc or Visual
 
 ## C/C++ Library
 
-The library, usb_relay_device.dll, is reproduction of the Windows DLL provided by resellers of the devices.  
+The library, `usb_relay_device.dll`, is reproduction of the Windows DLL provided by resellers of the devices.  
 The interface .h file is `lib/usb_relay_device.h`  
+
+On Mac OS X the name of the library is `usb_relay_device.dylib`, on Linux - `usb_relay_device.so`.
+
 Documentation: [doc/Readme_USB-Relay-DLL.md](https://github.com/pavel-a/usb-relay-hid/blob/master/doc/Readme_USB-Relay-DLL.md)
 
 ## Hacking
@@ -44,7 +47,7 @@ Required to build:
  * OS X: Xcode 6 and IOKit framework
  * Linux: libusb-devel + standard C toolkit package.
 
-We do not want to use 3rd party HID libraries instead of libusb, because they tend to be more complicated than libusb, and not always available.
+We do not want to use 3rd party Linux HID libraries instead of libusb, because they tend to be more complicated than libusb, and not always available.
 
 ## Hardware, electrical design
 
