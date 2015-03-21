@@ -15,7 +15,7 @@ On Linux, tweaking of device detection (ex. udev scripts) may be needed to allow
 On Linux or other platforms that use libusb, the libusb library must be installed (currently v0.1, later maybe v. 1.x).  
 Unless the software is built statically, the C runtime libraries (libc or Visual C++ runtme) must be installed.
 
-## C/C++ Library
+## Dynamic Library for C/C++
 
 The library, `usb_relay_device.dll`, is reproduction of the Windows DLL provided by resellers of the devices.  
 The interface .h file is `lib/usb_relay_device.h`  
@@ -26,24 +26,25 @@ Documentation: [doc/Readme_USB-Relay-DLL.md](https://github.com/pavel-a/usb-rela
 
 ## Hacking
 
-Source tree:
+The source tree:
 
- * `commandline` - the command line utility 
- * `lib` - the library
+ * `commandline` - the command line utility and low-level USB HID layer
+ * `lib` - the dynamic library
  * `doc` - documentation (see also docum files in other dirs)
- * `windows-vs` - Stuff specific for building on Windows, using VS 2013 or 2008:  
-   The VS solution files and VS projects specific to Windows.
+ * `windows-vs` - Stuff specific for Windows:  
+   - VS solution files and VS projects specific to Windows; using VS 2013 or 2008.
+   - Windows GUI demo program
 
 ## How to build
 
  * **Linux**: `cd commandline/makemake && make`
  * **OS X**:  `cd commandline && xcodebuild`
  * **Windows**: Run Visual Studio; open the solution in windows-vc dir. Select configuration and build.
+ * Windows with GCC/Mingw: not done.
 
 Required to build:
- * Windows, VS 2013 Communtity edition: just this, and its matching SDK.
- * Windows, VC++ 2008, 2010: Windows Driver Kit (WDK) 7.1 or newer.
- * Windows with GCC/Mingw: not yet.
+ * Windows, VS 2013 Community edition: just this, and its matching SDK.
+ * Windows, VC++ 2008, 2010: needs also Windows Driver Kit (WDK) 7.1 or newer.
  * OS X: Xcode 6 and IOKit framework
  * Linux: libusb-devel + standard C toolkit package.
 
@@ -51,7 +52,7 @@ We do not want to use 3rd party Linux HID libraries instead of libusb, because t
 
 ## Hardware, electrical design
 
-The E-bay merchants provide the scheme and details on the electric connection.
-There are various models: for 250V AC, 12 or 5V DC, and others.
+There are various relay models: for 250V AC, 12 or 5V DC, with standard and mini USB connectors.
+The E-Bay merchants provide the scheme and details on the electric connection.
 
 **WE DO NOT TAKE RESPONSIBILITY FOR ANY DAMAGE**. Use the software on your own risk.
