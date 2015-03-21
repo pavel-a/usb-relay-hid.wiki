@@ -17,7 +17,7 @@ Unless the software is built statically, the C runtime libraries (libc or Visual
 
 ## Dynamic Library for C/C++
 
-The library, `usb_relay_device.dll`, is reproduction of the Windows DLL provided by resellers of the devices.  
+The library, `usb_relay_device.dll`, is a reproduction of the Windows DLL provided by E-Bay merchants.  
 The interface .h file is `lib/usb_relay_device.h`  
 
 On Mac OS X the name of the library is `usb_relay_device.dylib`, on Linux - `usb_relay_device.so`.
@@ -32,7 +32,7 @@ The source tree:
  * `lib` - the dynamic library
  * `doc` - documentation (see also docum files in other dirs)
  * `windows-vs` - Stuff specific for Windows:  
-   - VS solution files and VS projects specific to Windows; using VS 2013 or 2008.
+   - VS solution files and projects specific to Windows; using VS 2013 or 2008.
    - Windows GUI demo program
 
 ## How to build
