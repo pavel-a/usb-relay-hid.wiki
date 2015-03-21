@@ -12,8 +12,8 @@ On Windows and OS X it runs using the built-in HID support, no extra run time de
 
 On Linux, tweaking of device detection (ex. udev scripts) may be needed to allow non-root users access the devices.
 
-On Linux or other platforms that use libusb, the libusb library must be installed (currently v0.1, later maybe v. 1.x).  
-Unless the software is built statically, the C runtime libraries (libc or Visual C++ runtme) must be installed.
+On Linux or other platforms that use libusb, the libusb dynamic library must be installed (currently v.0.1; the newer 1.x packages usually include the 0.1 lib as well).  
+Unless the software is built statically, the C runtime libraries (libc or Visual C++ runtime) must be installed.
 
 ## Dynamic Library for C/C++
 
