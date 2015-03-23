@@ -4,15 +4,16 @@ The utility supports multiple 1-, 2- 4- or 8-relays USB boards.
 
 **Usage and examples**: see the [readme file in the "commandline" project](https://github.com/pavel-a/usb-relay-hid/blob/master/commandline/README-hidusb-relay-cmd.txt).
 
-It works on Windows (any version, 32 and 64-bit), Linux (any version, via libusb 0.1), Apple OS X 10.9+.
+It works on Windows (XP and up, 32 and 64-bit), Linux (via libusb 0.1), Apple OS X 10.9+.
 
 Note: I do not have 4 and 8-relays devices, so these not tested yet.
 
 On Windows and OS X it runs using the built-in HID support, no extra run time dependencies at all, and no admin rights needed.
 
-On Linux, tweaking of device detection (ex. udev scripts) may be needed to allow non-root users access the devices.
+On Linux: to allow non-root users access to the devices, tweaking of udev scripts may be needed.
 
-On Linux or other platforms that use libusb, the libusb dynamic library must be installed (currently v.0.1; the newer 1.x packages usually include the 0.1 lib as well).  
+On Linux or other platforms that use libusb, the libusb dynamic library must be installed (currently v.0.1; the newer 1.x packages usually include the 0.1 lib as well).
+  
 Unless the software is built statically, the C runtime libraries (libc or Visual C++ runtime) must be installed.
 
 ## Dynamic Library for C/C++
@@ -39,12 +40,12 @@ The source tree:
 
  * **Linux**: `cd commandline/makemake && make`
  * **OS X**:  `cd commandline && xcodebuild`
- * **Windows**: Run Visual Studio; open the solution in windows-vc dir. Select configuration and build.
+ * **Windows**: Run Visual Studio; open the solution in `windows-vs` dir. Select desired configuration(s) and hit the Build button.
  * Windows with GCC/Mingw: not done.
 
 Required to build:
  * Windows, VS 2013 Community edition: just this, and its matching SDK.
- * Windows, VC++ 2008, 2010: needs also Windows Driver Kit (WDK) 7.1 or newer.
+ * Windows, VS 2008, 2010 (or VC++ Express): needs also Windows Driver Kit (WDK) 7.1 or newer for Win7 (not Win8!).
  * OS X: Xcode 6 and IOKit framework
  * Linux: libusb-devel + standard C toolkit package.
 
