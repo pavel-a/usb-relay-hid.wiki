@@ -33,7 +33,7 @@ The source tree:
  * `lib` - the dynamic library
  * `doc` - documentation (see also docum files in other dirs)
  * `windows-vs` - Stuff specific for Windows:  
-   - VS solution files and projects specific to Windows; using VS 2013 or 2008.
+   - VS solution files and projects specific to Windows; using VS 2013 or 2008, or VS 2015 (beta).
    - Windows GUI demo program
 
 ## How to build
@@ -50,6 +50,8 @@ Required to build:
  * Linux: libusb-devel + standard C toolkit package.
 
 We do not want to use 3rd party Linux HID libraries instead of libusb, because they tend to be more complicated than libusb, and not always available.
+
+The make-release-xxxx scripts copy build products to a "release" directory. The make-release scripts are per platform. Files built on all platforms can be combined in a single archive. Copying common files (docs, .h files, tests) duplicates in each script (yep, that's bad).
 
 ## Hardware, electrical design
 
