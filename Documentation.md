@@ -33,20 +33,21 @@ The source tree:
  * `lib` - the dynamic library
  * `doc` - documentation (see also docum files in other dirs)
  * `windows-vs` - Stuff specific for Windows:  
-   - VS solution files and projects specific to Windows; using VS 2013 or 2008, or VS 2015 (beta).
+   - VS solution files, projects specific to Windows.
    - Windows GUI demo program
 
 ## How to build
 
  * **Linux**: `cd commandline/makemake && make`
  * **OS X**:  `cd commandline && xcodebuild`
- * **Windows**: Run Visual Studio; open the solution in `windows-vs` dir. Select desired configuration(s) and hit the Build button.
+ * **Windows**: Run Visual Studio; open the solution in `windows-vs` dir. Solution and project files are specific for each supported VS version. Select desired configuration(s) and hit the Build button. 
  * Windows with GCC/Mingw: not done.
 
 Required to build:
+ * Windows, VS 2015 (CTP6) just this, and its matching SDK.
  * Windows, VS 2013 Community edition: just this, and its matching SDK.
- * Windows, VS 2008, 2010 (or VC++ Express): needs also Windows Driver Kit (WDK) 7.1 or newer for Win7 (not Win8!).
- * OS X: Xcode 6 and IOKit framework
+ * Windows, VS 2008, 2010 (or VC++ Express): needs also Windows Driver Kit (WDK) 7.1 or newer for Win7 (not Win8 or Win10!).
+ * OS X: Xcode 6.1 and IOKit framework
  * Linux: libusb-devel + standard C toolkit package.
 
 We do not want to use 3rd party Linux HID libraries instead of libusb, because they tend to be more complicated than libusb, and not always available.
