@@ -33,4 +33,4 @@ These projects includes firmware design for these relay boards:
 "A tool to control a USBRelay2 board" [github.com/davidbuechi/UsbRelay](https://github.com/davidbuechi/UsbRelay)
 
 
-USB Relay [github.com/johannesk/usb-relay](https://github.com/johannesk/usb-relay)  by Johannes Krude - complete with hardware and firmware, based on V-USB, but not HID - so requires a driver.
+USB Relay [github.com/johannesk/usb-relay](https://github.com/johannesk/usb-relay)  by Johannes Krude - complete with hardware and firmware, based on V-USB, but not HID. The API uses libusb - so possibly requires a driver on platforms that do not fully support libusb .
