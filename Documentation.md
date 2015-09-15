@@ -23,7 +23,7 @@ The interface .h file is `lib/usb_relay_device.h`
 
 On Mac OS X the name of the library is `usb_relay_device.dylib`, on Linux - `usb_relay_device.so`.
 
-Documentation: [doc/Readme_USB-Relay-DLL.md](https://github.com/pavel-a/usb-relay-hid/blob/master/doc/Readme_USB-Relay-DLL.md)
+Library reference: see [doc/Readme_USB-Relay-DLL.md](https://github.com/pavel-a/usb-relay-hid/blob/master/doc/Readme_USB-Relay-DLL.md)
 
 ## Hacking
 
@@ -33,7 +33,7 @@ The source tree:
  * `lib` - the dynamic library
  * `doc` - documentation (see also docum files in other dirs)
  * `windows-vs` - Stuff specific for Windows:  
-   - VS solution files, projects specific to Windows.
+   - Visual Studio solution files, projects specific to Windows.
    - Windows GUI demo program
 
 ## How to build
@@ -44,19 +44,21 @@ The source tree:
  * Windows with GCC/Mingw: not done.
 
 Required to build:
- * Windows, VS 2015 (CTP6) just this, and its matching SDK.
- * Windows, VS 2013 Community edition: just this, and its matching SDK.
- * Windows, VS 2008, 2010 (or VC++ Express): needs also Windows Driver Kit (WDK) 7.1 or newer for Win7 (not Win8 or Win10!).
+ * Windows: VS 2015 Community edition, and its matching SDK.
+ * Windows: VS 2013 Community edition, and its matching SDK.
+ * Windows: VS 2008, 2010 (or VC++ Express): needs also Windows Driver Kit (WDK) 7.1 or newer for Win7 (not Win8 or Win10!).
  * OS X: Xcode 6.1 and IOKit framework
- * Linux: libusb-devel + standard C toolkit package.
+ * Linux: libusb-devel + standard C & make toolkit package.
 
 We do not want to use 3rd party Linux HID libraries instead of libusb, because they tend to be more complicated than libusb, and not always available.
 
-The make-release-xxxx scripts copy build products to a "release" directory. The make-release scripts are per platform. Files built on all platforms can be combined in a single archive. Copying common files (docs, .h files, tests) duplicates in each script (yep, that's bad).
+### Producing a release
+
+The make-release-xxxx scripts copy build products to a common "release" directory. Each make-release script is for one platform. Files built on all platforms can then be combined in a single archive. Copying common files (docs, .h files, tests) duplicates in each script (yep, that's bad).
 
 ## Hardware, electrical design
 
-There are various relay models: for 250V AC, 12 or 5V DC, with standard and mini USB connectors.
+There are various relay models: for 250V AC, 12 or 5V DC, with full-size or mini USB connectors.
 The E-Bay merchants provide the scheme and details on the electric connection.
 
 **WE DO NOT TAKE RESPONSIBILITY FOR ANY DAMAGE**. Use the software on your own risk.
