@@ -8,11 +8,11 @@ It works on Windows (XP and up, 32 and 64-bit), Linux (via libusb 0.1), Apple OS
 
 Note: I do not have 4 and 8-relays devices, so these not tested yet.
 
-On Windows and OS X it runs using the built-in HID support, no extra run time dependencies at all, and no admin rights needed.
+On Windows and OS X it uses the built-in HID support, there are no other run time dependencies at all, and no admin rights needed.
 
 On Linux: to allow non-root users access to the devices, tweaking of udev scripts may be needed.
 
-On Linux or other platforms that use libusb, the libusb dynamic library must be installed (currently v.0.1; the newer 1.x packages usually include the 0.1 lib as well).
+On Linux or other platforms that use libusb, the libusb dynamic library must be installed (currently v.0.1; the newer 1.x packages usually install the 0.1 lib as well).
   
 Unless the software is built statically, the C runtime libraries (libc or Visual C++ runtime) must be installed.
 
