@@ -58,7 +58,6 @@ The make-release-xxxx scripts copy build products to a common "release" director
 
 ## Hardware, electrical design
 
-There are various relay models: for 250V AC, 12 or 5V DC, with full-size or mini USB connectors.
-The E-Bay merchants provide the scheme and details on the electric connection.
-
 **WE DO NOT TAKE RESPONSIBILITY FOR ANY DAMAGE**. Use the software on your own risk.
+
+[[Hardware-&-electrical-notes]]
