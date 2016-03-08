@@ -25,7 +25,18 @@ On Mac OS X the name of the library is `usb_relay_device.dylib`, on Linux - `usb
 
 Library reference: see [doc/Readme_USB-Relay-DLL.md](https://github.com/pavel-a/usb-relay-hid/blob/master/doc/Readme_USB-Relay-DLL.md)
 
-## Hardware, electrical design
+
+## Python interface for the dynamic library:
+
+ * `test2m.py` - simple test for 1- and 2-relay devices: enumerate, switch on/off ...
+
+This test uses the CTYPES Python library for dynamically loading the library. It does not define any extra layers, classes etc. 
+
+We tested it with CPython 2.7 and 3.x on Windows and OS X 10.10. 
+
+The file test2m.py is in Releases.
+
+## WARNING
 
 **WE DO NOT TAKE RESPONSIBILITY FOR ANY DAMAGE**. Use the software on your own risk.
 
