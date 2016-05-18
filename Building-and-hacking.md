@@ -37,7 +37,7 @@ Supported VS versions:
  * VS 2015 Community edition Update 2, and its matching SDK (win10), VS 2015 Express for Desktop
  * VS 2013 Community edition Update 5, and its matching SDK (win8.1)
  * VS 2008, 2010 (or VC++ Express): needs also Windows Driver Kit (WDK) 7.1 or newer for Win7 (not Win8 or Win10!)
-   * Optional: Python add-on (PTVS) - for working on Python tests 
+ * Optional: Python add-on (PTVS) - for working on Python test scripts 
 
 * Windows with GCC/Mingw: not done.
 
@@ -46,6 +46,7 @@ Supported VS versions:
 * Build command:  `cd commandline && xcodebuild`
 * Requirements:
   *  Xcode 6.1+ and IOKit framework
+* Supported versions: Yosemite and newer (what I've tested).
 
 
 
@@ -62,5 +63,5 @@ Files built on all platforms can then be combined in a single archive. Copying c
 
 * Update to libusb 1.x ?
 * Windows: make native .NET library (for VB, Powershell... instead of pinvokes). (Consider this also on Linux with Xamarin?) HELP WANTED.
-* Use cmake to produce makefiles and VC++ projects
+* Use Cmake to produce makefiles and VC++ projects. HELP WANTED.
 
