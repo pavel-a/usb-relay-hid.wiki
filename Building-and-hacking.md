@@ -28,13 +28,13 @@ We do not want to use 3rd party Linux HID libraries instead of libusb, because t
 Run Visual Studio; open the solution in `windows-vs` dir. Solution and project files are specific for each supported VS version. Select desired configuration(s) and hit the Build button. 
 
 * Select oldest target OS version in properties of VC++ projects. 
-* Use the WinXP compatibility option in 32-bit configuration if needed (and why not?). For 64-bit, Win7 is the oldest version. (Vista/2008 users, update!)
+* Use the WinXP compatibility option in 32-bit configuration if needed (and why not?). For 64-bit, Win7 is the oldest version. (Vista/2008 users, get updated!)
 * Select not to use runtime DLLs
 * UAC setting: not needed, run as standard user.
 
 
 Supported VS versions:
- * VS 2015 Community edition Update 1, and its matching SDK (win10)
+ * VS 2015 Community edition Update 2, and its matching SDK (win10), VS 2015 Express for Desktop
  * VS 2013 Community edition Update 5, and its matching SDK (win8.1)
  * VS 2008, 2010 (or VC++ Express): needs also Windows Driver Kit (WDK) 7.1 or newer for Win7 (not Win8 or Win10!)
    * Optional: Python add-on (PTVS) - for working on Python tests 
